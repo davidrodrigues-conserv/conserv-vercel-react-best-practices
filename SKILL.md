@@ -5,7 +5,7 @@ description: Otimização de performance para React e aplicações web Manus. Us
 
 # React Best Practices
 
-> **Natureza desta skill:** não é uma criação original da CONSERV nem de David Rodrigues. É uma adaptação para uso no Manus, preparada por **David Rodrigues — Engenheiro e Analista de Sistemas**, com atribuição à fonte original indicada na documentação do repositório.
+> **Natureza desta skill:** o `conserv-design-system`, os guardrails CONSERV e a adaptação específica para uso no Manus foram criados por **David Rodrigues — Engenheiro e Analista de Sistemas — e pela CONSERV**. A base upstream de performance desta skill é externa e permanece atribuída aos seus autores originais; esta skill não reivindica autoria sobre o material upstream.
 
 Use esta skill para prevenir waterfalls, bundle excessivo, re-renderizações desnecessárias, listeners duplicados e renderização lenta em aplicações React. O objetivo é melhorar performance sem mudar comportamento funcional, tokens CONSERV, navegação ou decisões de marca.
 

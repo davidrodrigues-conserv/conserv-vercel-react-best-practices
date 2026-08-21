@@ -2,7 +2,7 @@
 
 Otimização de performance para React e aplicações web do Manus, com foco em waterfalls, bundle, fetching, re-renderização, listeners, renderização e carregamento.
 
-> **Aviso de autoria:** este projeto **não foi criado originalmente pela CONSERV nem pelo mantenedor deste repositório**. Ele é uma **adaptação para uso no Manus** baseada em trabalho e ideias de terceiros. Os autores, projetos, marcas e direitos das fontes originais permanecem reconhecidos; não há reivindicação de autoria original nem endosso por parte dos autores upstream.
+> **Declaração correta de autoria:** o `conserv-design-system`, os guardrails CONSERV e a adaptação específica para uso no Manus foram criados por **David Rodrigues — Engenheiro e Analista de Sistemas — e pela CONSERV**. A base de boas práticas de performance é externa; não reivindicamos a autoria do material upstream nem sugerimos afiliação ou endosso pelos autores originais.
 
 ## O que esta skill faz
 
@@ -24,9 +24,10 @@ A adaptação respeita React, Vite, Tailwind, Wouter, tRPC e React Query nos tem
 
 Identifique o sintoma, leia os consumidores e providers, reúna evidência disponível, aplique primeiro correções locais e reversíveis, verifique loading, erro, vazio, foco e responsividade, e rode typecheck, testes e build. Compare antes e depois quando houver métrica. Evite `useMemo`, `useCallback`, virtualização ou dependências novas sem evidência de necessidade.
 
-## Declaração de adaptação e proveniência
+## O que é nosso e o que foi adaptado
 
-Este repositório contém uma adaptação, não uma criação original. A finalidade desta publicação é tornar o material utilizável no Manus, ajustar as recomendações às convenções React/Vite/tRPC e documentar os guardrails do ecossistema CONSERV. Não reivindicamos a autoria do trabalho upstream.
+O `conserv-design-system`, os guardrails de marca e a camada de integração com o Manus são trabalho original da CONSERV, preparado por David Rodrigues. A base de boas práticas de performance e as ideias da fonte externa são de seus autores originais; nós as adaptamos para React/Vite/tRPC e para o fluxo do Manus, acrescentando as regras específicas da CONSERV. Portanto, esta publicação combina conteúdo externo atribuído com uma adaptação e uma camada de governança CONSERV próprias.
+
 
 ## Proveniência
 
